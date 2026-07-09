@@ -1,0 +1,11 @@
+# ( MODULE.bazel )
+# Rastrea las dependencias de nuestro proyecto
+# tambien marca el directorio raiz del proyecto
+# Cumple una función similar a la del archivo go.mod en Go.
+
+# Contiene una única dependencia (rules_go) conjunto de reglas para Go.
+
+bazel_dep(
+    name = "rules_go",
+    version = "0.50.1",
+)

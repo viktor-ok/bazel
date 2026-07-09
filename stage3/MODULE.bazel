@@ -1,0 +1,16 @@
+# Este modulo Bazel es un Repositorio (Repo)
+
+# configuramos las dependencias que usara bazel
+# para compilar nuestro codigo para GO
+
+# En un espacio de trabajo local de Bazel,
+# un módulo está representado por un repositorio.
+module(
+    name = "fortuna",
+    version = "1.0"
+)
+
+bazel_dep(
+    name = "rules_go",
+    version = "0.50.1",
+)
