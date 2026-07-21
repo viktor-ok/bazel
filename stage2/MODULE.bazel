@@ -6,7 +6,7 @@
 # En un espacio de trabajo local de Bazel,
 # un módulo está representado por un repositorio.
 module(
-    name = "fortuna",
+    name = "fortune",
     version = "1.0"
 )
 

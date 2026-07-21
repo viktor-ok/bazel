@@ -1,5 +1,5 @@
-// Package fortune ...
-package fortune
+// Package fortuna ...
+package fortuna
 
 import "math/rand"
 
