@@ -34,7 +34,3 @@ func main() {
 // ./bazel-bin/fortuna/fortuna_test_/fortuna_test
 
 // ----------------------------------------------------------------------------- |
-
-// Tutorial 2 bazel
-// Source: https://dilipkumar.medium.com/build-your-golang-project-using-go-mod-vs-bazel-2b33b31cb2af
-// 8.0 Bazel: Con paquete local
