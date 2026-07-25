@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/viktor-ok/bazel_tutorial/stage3/fortuna"
+	"github.com/viktor-ok/bazel/stage3/fortuna"
 )
 
 func main() {

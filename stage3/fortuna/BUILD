@@ -10,7 +10,7 @@ load("@rules_go//go:def.bzl", "go_library", "go_test")
 go_library(
     name = "fortuna",
     srcs = ["fortuna.go"],
-    importpath = "github.com/viktor-ok/bazel_tutorial/stage3/fortuna",
+    importpath = "github.com/viktor-ok/bazel/stage3/fortuna",
     visibility = ["//visibility:public"],
 )
 
