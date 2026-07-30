@@ -2,7 +2,10 @@ module github.com/viktor-ok/bazel/stage5
 
 go 1.26.5
 
-require github.com/gofiber/fiber/v3 v3.4.0
+require (
+	github.com/gofiber/fiber/v3 v3.4.0
+	github.com/joho/godotenv v1.5.1
+)
 
 require (
 	github.com/andybalholm/brotli v1.2.2 // indirect
